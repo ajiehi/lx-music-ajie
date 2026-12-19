@@ -125,8 +125,8 @@
       "last_status": "异常"
     },
     "gc.kxwa.top": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "gitee.com": {
       "consecutive_failures": 0,
@@ -291,8 +291,8 @@
     "juhe": "异常",
     "lx": "异常",
     "qdy": "可用",
-    "xinghai": "可用",
+    "xinghai": "异常",
     "yuningxi": "可用"
   },
-  "updated_at": "2026-12-19 04:52"
+  "updated_at": "2026-12-20 03:58"
 }
